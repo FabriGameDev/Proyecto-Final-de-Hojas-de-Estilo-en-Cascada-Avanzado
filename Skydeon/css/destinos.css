@@ -1,0 +1,233 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap');
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background-color: #eaf6fb;
+}
+
+.barra-navegacion {
+  background-color: #eaf6fb; 
+  box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.titulo-agencia {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #004aad;
+}
+
+.navbar-brand img {
+  max-height: 60px;
+}
+
+.enlace-nav {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #004aad;
+  padding: 10px 18px;
+  border-radius: 10px;
+  transition: all 0.3s ease-in-out;
+  position: relative;
+}
+
+.enlace-nav:hover {
+  transform: scale(1.1);
+  color: #002f6c;
+}
+
+.enlace-nav.active {
+  background-color: #00bcd4;
+  color: #ffffff !important;
+  transition: background-color 0.4s ease;
+}
+
+.navbar-brand {
+  margin-right: auto;
+}
+
+.navbar-nav {
+  gap: 10px;
+}
+
+@media (max-width: 992px) {
+  .navbar-nav {
+    margin-top: 10px;
+  }
+}
+
+.seccion-principal {
+  padding: 2rem;
+  text-align: center;
+  animation: SlideInUp 1s ease-in-out;
+}
+
+@keyframes SlideInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.titulo {
+  color: #0077b6;
+  font-weight: bold;
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.descripcion, .subdescripcion {
+  color: #333;
+  margin: 0.3rem 0;
+  font-size: 1.1rem;
+}
+
+.filtro {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.boton-filtro {
+  border: 2px solid #0077b6;
+  background-color: transparent;
+  color: #0077b6;
+  padding: 0.5rem 1.2rem;
+  border-radius: 2rem;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.boton-filtro.activo {
+  background-color: #0077b6;
+  color: white;
+}
+
+.contenedor-destinos {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 2rem;
+  margin: 0 auto; 
+  padding: 0 1rem;
+  animation: slideInDown 1s ease-in-out;
+}
+
+@media (min-width: 600px) {
+  .contenedor-destinos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 900px) {
+  .contenedor-destinos {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@keyframes slideInDown {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.destino {
+  background-color: white;
+  border-radius: 15px;
+  padding-bottom: 1rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+  max-width: 400px; 
+  margin: 0 auto;    
+}
+
+.destino:hover {
+  transform: translateY(-5px);
+}
+
+.destino img {
+  width: 100%;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+  height: 225px;
+  object-fit: cover;
+}
+
+.destino h3 {
+  color: #0077b6;
+  margin: 1rem 0 0.5rem;
+}
+
+.destino p {
+  margin: 0 1rem 1rem;
+  color: #444;
+}
+
+.boton-ver {
+  background-color: #00b4d8;
+  color: white;
+  border: none;
+  padding: 0.5rem 1.5rem;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.boton-ver:hover {
+  background-color: #0077b6;
+}
+
+
+@media (max-width: 600px) {
+  .descripcion, .subdescripcion {
+    font-size: 1rem;
+  }
+
+  .titulo {
+    font-size: 2rem;
+  }
+
+  .linea-divisoria {
+    width: 80%;
+  }
+}
+
+.seccion-footer {
+  background-color: #000000;
+}
+.enlace-footer {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+.enlace-footer:hover {
+  color: #dceeff;
+  text-decoration: underline;
+}
+
+.red-social {
+  font-size: 1.5rem;
+  color: white;
+  margin-right: 10px;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+.red-social:hover {
+  transform: scale(1.2);
+  color: #ffec99;
+}
+
+.icono-pago {
+  transition: transform 0.3s ease;
+}
+.icono-pago:hover {
+  transform: rotate(5deg) scale(1.1);
+}

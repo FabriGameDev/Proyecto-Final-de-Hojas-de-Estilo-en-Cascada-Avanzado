@@ -1,0 +1,442 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap');
+
+body {
+  font-family: 'Nunito', sans-serif;
+}
+
+
+.barra-navegacion {
+  background-color: #eaf6fb; 
+  box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+.titulo-agencia {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #004aad;
+}
+
+.navbar-brand img {
+  max-height: 60px;
+}
+
+
+.enlace-nav {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #004aad;
+  padding: 10px 18px;
+  border-radius: 10px;
+  transition: all 0.3s ease-in-out;
+  position: relative;
+}
+
+
+.enlace-nav:hover {
+  transform: scale(1.1);
+  color: #002f6c;
+}
+
+
+.enlace-nav.active {
+  background-color: #00bcd4;
+  color: #ffffff !important;
+  transition: background-color 0.4s ease;
+}
+
+
+.navbar-brand {
+  margin-right: auto;
+}
+
+.navbar-nav {
+  gap: 10px;
+}
+
+
+@media (max-width: 992px) {
+  .navbar-nav {
+    margin-top: 10px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .seccion-beneficios {
+    padding: 3rem 1rem;
+  }
+
+  .btn-animado {
+    padding: 10px 25px;
+    font-size: 1rem;
+  }  
+}
+
+.seccion-hero {
+  background: url('../img/hero.jpg') no-repeat center center/cover;
+  min-height: 520px;
+  animation: entradaHero 1s ease-out both;
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7); 
+}
+
+.titulo-arcoiris {
+  animation: arcoiris 4s linear infinite;
+  font-weight: 700;
+  text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.6);
+}
+
+.texto-hero {
+  font-size: 2.3rem;
+  font-weight: 500;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6); 
+}
+
+
+@keyframes arcoiris {
+  0%    { color: #ff4b5c; }
+  14%   { color: #ffb400; }
+  28%   { color: #00c2cb; }
+  42%   { color: #17c964; }
+  56%   { color: #7158e2; }
+  70%   { color: #e84393; }
+  84%   { color: #ff6f61; }
+  100%  { color: #ff4b5c; }
+}
+
+@keyframes entradaHero {
+  0%   { opacity: 0; transform: translateY(40px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+
+@media (max-width: 576px) {
+  .titulo-arcoiris {
+    font-size: 2rem;
+  }
+
+  .texto-hero {
+    font-size: 1rem;
+  }
+
+  .seccion-hero {
+    padding: 2rem 1rem;
+    min-height: 400px;
+  }
+}
+
+.bg-celeste {
+  background-color: #eaf6fb;
+}
+
+.titulo-seccion {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #0077b6;
+  position: relative;
+  animation: slideIn 1s ease-out;
+}
+
+.tarjeta-destino {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+.tarjeta-destino:hover {
+  transform: scale(1.05) translateY(-5px);
+  box-shadow: 0 6px 20px rgba(22, 82, 146, 3.2);
+  border-bottom: 4px solid #00b4d8;
+}
+
+.animacion-entrada {
+  animation: deslizarDesdeAbajo 0.8s ease-out both;
+}
+
+@keyframes deslizarDesdeAbajo {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+.img-destino {
+  height: 240px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.tarjeta-destino:hover .img-destino {
+  transform: scale(1.08);
+}
+
+.titulo-destino {
+  font-weight: 600;
+  color: #023e8a;
+  position: relative;
+  transition: color 0.3s;
+}
+
+.titulo-destino::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 3px;
+  bottom: -5px;
+  left: 0;
+  background-color: #0096c7;
+  transition: width 0.4s ease;
+}
+
+.tarjeta-destino:hover .titulo-destino::after {
+  width: 100%;
+}
+
+.texto-destino {
+  color: #555;
+  transition: color 0.3s;
+}
+
+.tarjeta-destino:hover .texto-destino {
+  color: #333;
+}
+
+
+.seccion-servicios {
+  background-color: #eaf6fb;
+}
+
+
+.titulo-servicio {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #0077b6;
+  transition: color 0.3s ease;
+}
+
+
+.descripcion-servicio {
+  color: #333;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+
+.servicio {
+  background-color: white;
+  padding: 25px;
+  margin: 10px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 123, 255, 0.1);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.servicio:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 8px 20px rgba(0, 123, 255, 0.25);
+}
+
+
+.animacion-servicio {
+  opacity: 0;
+  animation: aparecerDesdeAbajo 0.7s ease-out forwards;
+}
+
+.delay-1 {
+  animation-delay: 0.3s;
+}
+
+.delay-2 {
+  animation-delay: 0.6s;
+}
+
+@keyframes aparecerDesdeAbajo {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+.bg-celeste-claro {
+  background-color: #eaf6fb;
+}
+
+
+.img-carrusel {
+  border-radius: 12px;
+  max-height: 520px;
+  object-fit: cover;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+  transition: transform 0.4s ease-in-out;
+}
+
+.img-carrusel:hover {
+  transform: scale(1.015);
+}
+
+.carrusel-overlay {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: rgba(0, 0, 0, 0.55);
+  color: #fff;
+  padding: 15px 10px 3px 10px;
+  border-radius: 12px;
+  max-width: 85%;         
+  text-align: center;
+  font-size: 1.05rem;
+}
+
+@keyframes slideIn {
+  0% { opacity: 0; transform: translateY(-30px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+.testimonios-bg {
+  background-color: #eaf6fb;
+}
+
+.text-celeste {
+  color: #0077b6;
+}
+
+.animado-elemento {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: aparecerArriba 0.8s ease-out forwards;
+  animation-delay: 0.5s;
+}
+
+@keyframes aparecerArriba {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.estrellas {
+  color: #0077b6;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.imagen-testimonio {
+  transition: transform 0.8s ease, filter 0.3s ease;
+}
+
+.imagen-testimonio:hover {
+  transform: rotate(360deg);
+}
+
+.imagen-testimonio:active {
+  filter: grayscale(100%);
+}
+
+.ver-mas {
+  color: #0077b6;
+  cursor: pointer;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.ver-mas:hover {
+  text-decoration: underline;
+  color: #005f91;
+}
+
+.reseña-corta, .reseña-completa {
+  font-size: 0.96rem;
+  line-height: 1.5;
+  transition: all 0.3s ease-in-out;
+}
+
+.seccion-beneficios {
+  background-color: #eaf6fb;
+  color: #0077b6;
+  overflow: hidden;
+}
+
+.cta-titulo, .cta-texto {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: aparecerArriba 1s ease-out forwards;
+}
+
+.cta-titulo {
+  animation-delay: 0.3s;
+}
+
+.cta-texto {
+  animation-delay: 0.6s;
+}
+
+@keyframes aparecerArriba {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.btn-animado {
+  transition: all 0.4s ease;
+  font-weight: bold;
+  box-shadow: 0 0 15px rgba(0, 119, 182, 0.2);
+  border-radius: 50px;
+  padding: 12px 30px;
+  color: #0077b6;
+  border: 2px solid #0077b6;
+}
+
+.btn-animado:hover {
+  background-color: #0077b6;
+  color: white;
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(0, 119, 182, 0.4);
+}
+
+.seccion-footer {
+  background-color: #000000;
+}
+
+.enlace-footer {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+.enlace-footer:hover {
+  color: #dceeff;
+  text-decoration: underline;
+}
+
+.red-social {
+  font-size: 1.5rem;
+  color: white;
+  margin-right: 10px;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+.red-social:hover {
+  transform: scale(1.2);
+  color: #ffec99;
+}
+
+.icono-pago {
+  transition: transform 0.3s ease;
+}
+.icono-pago:hover {
+  transform: rotate(5deg) scale(1.1);
+}
